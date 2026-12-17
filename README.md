@@ -81,6 +81,22 @@ Then sign in:
 codex mcp login curiousdata
 ```
 
+### Grok Build
+
+Install from the [Grok Build Directory](https://grok-build.directory/plugins/curiousdataco) listing (click install there), or add it by hand by putting this in Grok Build's `mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "CuriousDataCo": {
+      "url": "https://curiousdataco.com/api/mcp"
+    }
+  }
+}
+```
+
+Then sign in with Google (or a workspace key) when prompted.
+
 ### Other MCP clients
 
 Any client that supports Streamable HTTP with OAuth can connect to `https://curiousdataco.com/api/mcp`.
@@ -129,7 +145,7 @@ Usage records for each call keep the tool name, sizes and timing, not the text o
 
 ## Registry
 
-Listed in the official MCP Registry as `com.curiousdataco/curiousdata`. See [server.json](server.json).
+Listed in the official MCP Registry as `com.curiousdataco/curiousdata`. See [server.json](server.json). Also listed in the [Grok Build Directory](https://grok-build.directory/plugins/curiousdataco).
 
 ## Terms and contact
 

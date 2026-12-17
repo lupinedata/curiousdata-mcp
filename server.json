@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.curiousdataco/curiousdata",
+  "title": "CuriousData",
+  "description": "Ask verified datasets in your workspace from an AI assistant.",
+  "websiteUrl": "https://curiousdataco.com",
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://curiousdataco.com/icon-v2-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://curiousdataco.com/logo-v2.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://curiousdataco.com/api/mcp"
+    }
+  ]
+}
